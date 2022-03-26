@@ -1,4 +1,4 @@
-Below is a list of automation and script examples, provided by the community.
+Below is a list of automation, script and entity examples, provided by the community.
 
 ---
 
@@ -34,3 +34,18 @@ tts_test:
         message: >-
           {{ message }}
 ```
+
+### Switch: Wake-On-LAN
+
+```yaml
+- platform: wake_on_lan
+  name: "your_pc_name"
+  mac: "00-00-00-00-00-00"
+  host: 10.0.0.5
+  broadcast_address: 10.0.0.255
+  turn_off:
+    service: switch.turn_on
+    data:
+      entity_id: switch.your_pc_hass_agent_shutdown_switch
+```
+
