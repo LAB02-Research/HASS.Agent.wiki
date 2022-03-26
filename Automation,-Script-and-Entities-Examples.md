@@ -35,7 +35,7 @@ tts_test:
           {{ message }}
 ```
 
-### Switch: Wake-On-LAN
+#### Switch: Wake-On-LAN
 
 ```yaml
 - platform: wake_on_lan
