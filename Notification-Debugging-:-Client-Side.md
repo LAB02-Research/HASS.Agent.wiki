@@ -57,7 +57,7 @@ There have been a few reports of users which had to change weird Windows setting
 Sometimes, when telemetry is disabled, it also disables notifications. You can temporarily reenable it with the following Powershell command:
 
 ```powershell
-Remove-ItemProperty -Path HKLM:\Software\Policies\Microsoft\Windows\DataCollection" -Name "AllowTelemetry
+Remove-ItemProperty -Path HKLM:\Software\Policies\Microsoft\Windows\DataCollection" -Name "AllowTelemetry"
 ```
 
 When everything's working, feel free to disable telemetry once again.
