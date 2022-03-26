@@ -49,3 +49,4 @@ tts_test:
       entity_id: switch.your_pc_hass_agent_shutdown_switch
 ```
 
+Alternative version: use a `Hibernate Command` to put your PC in hibernation instead.
