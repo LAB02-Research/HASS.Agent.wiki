@@ -12,6 +12,8 @@ The most important part is that you get the basic configuration right. You need 
 
 Please follow [this guide](https://github.com/LAB02-Research/HASS.Agent/wiki/Notification-Usage-&-Examples) to make sure the basics are good.
 
+----
+
 #### 2. Home Assistant Log Debugging
 
 You can use Home Assistant's log to see how the notification-integration's doing. Install the `Log Viewer` addon through HA's add-on store:
