@@ -1,0 +1,25 @@
+Below is a list of WMI-query examples, provided by the community.
+
+---
+
+#### Fetch CPU temp from OpenHardwareMonitor
+
+Scope: ```\\.\ROOT\OpenHardwareMonitor```
+
+Query: ```SELECT value FROM Sensor WHERE Name LIKE "%CPU Core%" AND SensorType = "Temperature"```
+
+#### Fetch CPU temp from OpenHardwareMonitor for AMD
+
+Scope: ```\\.\ROOT\OpenHardwareMonitor```
+
+Query: ```SELECT value FROM Sensor WHERE Name LIKE "%CPU Package%" AND SensorType = "Temperature"```
+
+#### Fetch CPU temp from AIDA64
+
+Scope: ```\\.\ROOT\WMI```
+
+Query: ```SELECT Value FROM AIDA64_SensorValues WHERE ID="TGPU1"```
+
+---
+
+More examples can be found in the [hass-workstation-server documentation](https://github.com/sleevezipper/hass-workstation-service/blob/master/documentation/WMIQuery.md).
