@@ -34,3 +34,19 @@ Reboot Home Assistant. Whenever you send a message, this should show up in your 
 ![Debug Output](https://raw.githubusercontent.com/LAB02-Research/HASS.Agent/main/Images/notifier_debug_logging.png)
 
 If not, something's wrong and HA can't reach your PC. Use the [Notification Debugging - HA Side](https://github.com/LAB02-Research/HASS.Agent/wiki/Notification-Debugging-:-Client-Side) manual to debug on the client (HASS.Agent on your PC) side.
+
+----
+
+#### 3. Manual Testing
+
+This is a bit more advanced, but if you use a tool like [Postman](https://www.postman.com), you can manually send a test notification.
+
+Configure as follows:
+
+![image](https://user-images.githubusercontent.com/81011038/160235625-4c4016eb-4b71-42c9-8982-6bdfb30934f7.png)
+
+Another way is by using curl:
+
+```
+curl -X POST -H "Content-Type: text/json" -d "{\"Message\": \"Test Message\", \"Title\": \"Test Title\"}" http://{device_ip}:5115/notify
+```
