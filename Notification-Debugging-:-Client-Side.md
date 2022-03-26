@@ -12,6 +12,16 @@ Your PC needs to be able to accept messages from Home Assistant. Normally, your 
 
 This is done for you during onboarding, however, you can always execute these steps again by going to **Configuration** -> **Notifications** and click `execute port reservation`.
 
+You can check whether HASS.Agent can be reached by going to this URL on another device on the same network (for instance your smartphone, when it's connected to WiFi):
+
+`http://{hass_agent_ip}:5115` 
+
+Make sure to change `{hass_agent_ip}` to the IP of the PC where HASS.Agent's installed. 
+
+If HASS.Agent is configured and the firewall rule's active, you'll see: `HASS.Agent Active`. If not, something is blocking access to HASS.Agent. Perhaps your using a 3rd party firewall (most paid antivirus have them these days). If that's the case, consult its documentation to see how you can allow an exception for port `5115` and/or `HASS.Agent.exe`.
+
+----
+
 #### 2. Windows Notifications Settings
 
 Windows manages which notifications are allowed and when. Usually HASS.Agent is allowed by default. If not, notifications aren't shown, even when you've correctly configured Home Assistant.
@@ -40,6 +50,8 @@ When you've done all this, try the `show test notification` button again in HASS
 
 Did the notification show? Great, you can now finish setting up in Home Assistant. If not, continue below.
 
+----
+
 #### 3. Obscure Windows configurations
 
 There have been a few reports of users which had to change weird Windows settings before it worked. For starters, if you're using privacy tools like [o&o shutup](https://www.oo-software.com/en/shutup10) or [decrapifier](https://github.com/n1snt/Windows-Decrapifier) (great tools by the way!), make sure they're not set to block notifications.
@@ -51,6 +63,8 @@ Remove-ItemProperty -Path HKLM:\Software\Policies\Microsoft\Windows\DataCollecti
 ```
 
 When everything's working, feel free to disable telemetry once again.
+
+----
 
 #### 4. External links
 
