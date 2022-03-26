@@ -45,6 +45,15 @@ Configure as follows:
 
 ![image](https://user-images.githubusercontent.com/81011038/160235625-4c4016eb-4b71-42c9-8982-6bdfb30934f7.png)
 
+Use this JSON object:
+
+```json
+{
+    "Message": "This is a test message",
+    "Title": "HASS Agent Test"
+}
+```
+
 Another way is by using curl:
 
 ```
