@@ -45,9 +45,11 @@ This is the corresponding HASS.Agent configuration:
 
 ![image](https://user-images.githubusercontent.com/81011038/161011893-21ff75d6-ec5b-4d54-9f92-d924c1f6f7b7.png)
 
-As you can see, I've left the command part empty. To stick with the above example, another option would be to configure BowPad here:
+As you can see, I've left the command part empty, since we're sending that from Home Assistant. 
 
-![image](https://user-images.githubusercontent.com/81011038/161012350-68725e41-2170-4429-b594-350b277bdf28.png)
+Another option is to add your command to HASS.Agent, and then send additional parameters from Home Assistant. To stick with the above example, in this case I would configure BowPad here:
+
+![image](https://user-images.githubusercontent.com/81011038/161015700-70d79c36-f07b-40ed-a60b-fefbb0f121ff.png)
 
 And then use the automation to launch a text file in BowPad:
 
@@ -81,3 +83,7 @@ This will show you the exact topic, and the option to copy the value to your cli
 ![image](https://user-images.githubusercontent.com/81011038/161013081-9aeeda25-ce30-436b-9740-730cdefde5b9.png)
 
 **Make sure you've entered the correct type and name of your command before copying this!**
+
+---
+
+If you've built a great command action, please share! You can mail it to lab02research@outlook.com or tell me on [Discord](https://discord.gg/nMvqzwrVBU), and I'll add it to this page for everlasting fame 😎 
