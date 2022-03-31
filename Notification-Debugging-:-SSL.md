@@ -2,7 +2,7 @@ If you use the DuckDNS addon, you can only access Home Assistant through SSL. Ho
 
 Configuration steps:
 
-- Install **NGINX Home Assistant SSL proxy** addon
+- Install `NGINX Home Assistant SSL proxy` addon
 - Configure as follows:
 
 ```yaml
