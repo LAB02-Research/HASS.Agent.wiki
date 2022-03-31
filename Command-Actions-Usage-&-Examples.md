@@ -45,7 +45,7 @@ This is the corresponding HASS.Agent configuration:
 
 ![image](https://user-images.githubusercontent.com/81011038/161011893-21ff75d6-ec5b-4d54-9f92-d924c1f6f7b7.png)
 
-As you can see, I've left the command part empty. To stick with this example, another option would be to configure BowPad here:
+As you can see, I've left the command part empty. To stick with the above example, another option would be to configure BowPad here:
 
 ![image](https://user-images.githubusercontent.com/81011038/161012350-68725e41-2170-4429-b594-350b277bdf28.png)
 
