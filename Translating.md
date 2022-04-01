@@ -1,6 +1,4 @@
-Starting with b2022.4.1, HASS.Agent has support for localization. 
-
-If you want to help out getting it translated into your prefered language, you can easily do so through our POEditor project - no coding knowledge required:
+If you want to help out getting HASS.Agent translated into your prefered language, you can easily do so through our POEditor project - no coding knowledge required:
 
 [POEditor HASS.Agent Project](https://poeditor.com/join/project/R7HIVG0wie)
 
