@@ -1,5 +1,5 @@
 <a href="https://github.com/LAB02-Research/HASS.Agent/">
-    <img src="https://raw.githubusercontent.com/LAB02-Research/HASS.Agent/main/src/HASS.Agent/Resources/logo_128.png" alt="HASS.Agent logo" title="HASS.Agent" align="right" height="128" /></a>
+    <img src="https://raw.githubusercontent.com/LAB02-Research/HASS.Agent/main/Images/logo_128.png" alt="HASS.Agent logo" title="HASS.Agent" align="right" height="128" /></a>
 
 # Welcome to the HASS.Agent wiki!
 
