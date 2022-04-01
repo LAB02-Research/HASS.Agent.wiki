@@ -34,7 +34,7 @@ When you're done for the day, please let us know you worked on the translations 
 
 Thank you for your time and effort! 
 
-Your name will of course be mentioned, if you want something else than the name you've registered with, send a mail with your info to lab02research@outlook.com.
+Your name will of course be mentioned. If you want something else than the name you've registered with, send a mail with your info to lab02research@outlook.com.
 
 ---
 
