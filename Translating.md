@@ -1,6 +1,8 @@
-Starting with b2022.4.1, HASS.Agent has support for localization. If you want to help out getting it translated into your prefered language, you can easily do so through our POEditor project:
+Starting with b2022.4.1, HASS.Agent has support for localization. 
 
-[POEditor Project](https://poeditor.com/join/project/R7HIVG0wie)
+If you want to help out getting it translated into your prefered language, you can easily do so through our POEditor project - no coding knowledge required:
+
+[POEditor HASS.Agent Project](https://poeditor.com/join/project/R7HIVG0wie)
 
 Everyone can join and dive right in. Just select the language you want to help with, and register or log in with a listed auth provider.
 
@@ -33,3 +35,7 @@ When you're done for the day, please let us know you worked on the translations 
 Thank you for your time and effort! 
 
 Your name will of course be mentioned, if you want something else than the name you've registered with, send a mail with your info to lab02research@outlook.com.
+
+---
+
+Thanks to [POEditor](https://poeditor.com) for providing a free opensource license!
