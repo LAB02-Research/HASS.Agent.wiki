@@ -2,6 +2,10 @@ If you want to help out getting HASS.Agent translated into your prefered languag
 
 [POEditor HASS.Agent Project](https://poeditor.com/join/project/R7HIVG0wie)
 
+Thanks to [POEditor](https://poeditor.com) for providing a free opensource license!
+
+### Instructions
+
 Everyone can join and dive right in. Just select the language you want to help with, and register or log in with a listed auth provider.
 
 ![image](https://user-images.githubusercontent.com/81011038/161296804-523fc90f-91a2-4a74-bdc8-c98ffe881131.png)
@@ -32,8 +36,15 @@ When you're done for the day, please let us know you worked on the translations 
 
 Thank you for your time and effort! 
 
-Your name will of course be mentioned. If you want something else than the name you've registered with, send a mail with your info to lab02research@outlook.com.
-
 ---
 
-Thanks to [POEditor](https://poeditor.com) for providing a free opensource license!
+### Translators
+
+These are the current translation heroes:
+
+| Language             | Translator                                     |
+|----------------------|------------------------------------------------|
+| Brazilian Portuguese | [Leandro Issa](https://github.com/LeandroIssa) |
+
+
+---
