@@ -29,7 +29,7 @@ logger:
 
 Reboot Home Assistant. Whenever you send a message, this should show up in your logs:
 
-![Debug Output](https://raw.githubusercontent.com/LAB02-Research/HASS.Agent/main/Images/notifier_debug_logging.png)
+![Debug Output](https://raw.githubusercontent.com/LAB02-Research/HASS.Agent/main/images/notifier_debug_logging.png)
 
 If not, something's wrong and HA can't reach your PC. Use the [Notification Debugging - HA Side](https://github.com/LAB02-Research/HASS.Agent/wiki/Notification-Debugging-:-Client-Side) manual to debug on the client (HASS.Agent on your PC) side.
 
