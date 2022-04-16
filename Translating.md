@@ -28,6 +28,14 @@ Just click on your text so it becomes editable, change it and continue with the 
 
 ---
 
+Tip (thanks Nejc), you can use `Automatic Translation`:
+
+![image](https://user-images.githubusercontent.com/81011038/163666680-6fdd7e6d-afbb-49f9-b4fc-f6da1016336b.png)
+
+Then work down the list correcting the entries.
+
+---
+
 When you're done for the day, please let us know you worked on the translations by sending a notification:
 
 ![image](https://user-images.githubusercontent.com/81011038/161297810-25722d35-54d2-4179-8d44-8dd7b9c6fe70.png)
@@ -42,9 +50,15 @@ Thank you for your time and effort!
 
 These are the current translation heroes:
 
-| Language             | Translator                                     |
-|----------------------|------------------------------------------------|
-| Brazilian Portuguese | [Leandro Issa](https://github.com/LeandroIssa) |
+| Language             | Translator                                     |  Progress   |
+|----------------------|------------------------------------------------|-------------|
+| Brazilian Portuguese | [Leandro Issa](https://github.com/LeandroIssa) |  100 %      |
+| French               | Neilge                                         |   27 %      |
+| German               | [Syntoxr](https://github.com/Syntoxr)          |   11 %      |
+| Greek                | AirChreece                                     |    2 %      |
+| Polish               | Łukasz                                         |    0 %      |
+| Slovenian            | Nejc                                           |  100 %      |
+
 
 
 ---
