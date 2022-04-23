@@ -1,7 +1,3 @@
-Note: this function only exists in versions b2022.3.31 (beta) and up.
-
----
-
 Normal commands contain a predefined value, which you can execute by toggling the command in Home Assistant. The limitation here is that you can't pass variables, say if you'd want to set the volume to a specific volume. Your only options would be volume up, volume down or make 100 buttons for every step..
 
 By using **actions**, you can pass additional variables when launching your command through an automation or script. The name action comes from the fact that HASS.Agent uses HA's built-in [action MQTT topic](https://www.home-assistant.io/docs/mqtt/discovery/).
