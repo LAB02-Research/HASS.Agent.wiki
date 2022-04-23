@@ -52,13 +52,13 @@ These are the current translation heroes:
 
 | Language             | Translator                                     |  Progress   |
 |----------------------|------------------------------------------------|-------------|
-| Brazilian Portuguese | [Leandro Issa](https://github.com/LeandroIssa) |  100 %      |
-| French               | Neilge                                         |   27 %      |
-| German               | [Syntoxr](https://github.com/Syntoxr)          |   11 %      |
-| Greek                | AirChreece                                     |    2 %      |
-| Polish               | Łukasz                                         |    0 %      |
-| Slovenian            | Nejc                                           |  100 %      |
-
+| Brazilian Portuguese | Leandro Issa                                   |  100 %      |
+| French               | Neilge, Carlos Cordero                         |   27 %      |
+| German               | Syntoxr, r100gspd                              |   11 %      |
+| Greek                | AirChreece                                     |    4 %      |
+| Polish               | Łukasz                                         |   26 %      |
+| Slovenian            | Nejc                                           |   99 %      |
+| Spanish              | Carlos Cordero                                 |    0 %      |
 
 
 ---
