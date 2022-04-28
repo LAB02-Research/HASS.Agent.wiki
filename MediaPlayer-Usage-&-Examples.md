@@ -38,3 +38,29 @@ If your application supports it, your current playing media will show up in Home
 
 ### Text-to-Speech
 
+By using this integration, you can use your PC as a text-to-speech target. You can easily test the functionality by using the developer tools in Home Assistant:
+
+![image](https://user-images.githubusercontent.com/81011038/165731015-140b67f5-cd52-4f45-a994-d4a81dd293f2.png)
+
+Or through YAML:
+
+```yaml
+service: tts.google_translate_say
+data:
+  entity_id: media_player.hass_agent_test_mediaplayer
+  message: this is a test message
+```
+
+Replace `google_translate_say` if you're using any other TTS service.
+
+### Notes
+
+Some extra info:
+
+* Besides TTS, you can play any .mp3 file on HASS.Agent directly
+  * This file can be online (http) or local
+  * Currently running audio will be aborted when a new file is received
+  * There are no controls, so you can't pause or stop (other than perhaps play an empty file)
+* You can't control the volume, but you can use Windows' Volume Mixer:
+
+![image](https://user-images.githubusercontent.com/81011038/165731564-d870fe88-1836-4d58-ab79-22d94c401486.png)
