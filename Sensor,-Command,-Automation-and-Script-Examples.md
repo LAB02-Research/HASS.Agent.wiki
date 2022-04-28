@@ -1,4 +1,4 @@
-Below is a list of automation, script and entity examples, provided by the community.
+Below is a list of examples, provided by the community.
 
 ---
 
@@ -50,3 +50,24 @@ tts_test:
 ```
 
 Alternative version: use a `Hibernate Command` to put your PC in hibernation instead.
+
+#### Sensor: GeoLocation
+
+```yaml
+alias: GPS voiture
+description: ''
+trigger:
+  - platform: state
+    entity_id: sensor.voiture_geolocation
+condition: []
+action:
+  - service: device_tracker.see
+    data:
+      dev_id: Voiture
+      gps:
+        - '{{ states(''sensor.voiture_geolocation'').split(",")[0] }}'
+        - '{{ states(''sensor.voiture_geolocation'').split(",")[1] }}'
+mode: single
+```
+
+This places the GeoLocation sensor as a `device_tracker` on the map (thanks **Neilge**).
