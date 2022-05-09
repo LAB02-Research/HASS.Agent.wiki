@@ -1,3 +1,9 @@
+The wiki has moved to readthedocs: https://hassagent.readthedocs.io
+
+These pages won't get updated, and will be removed after the next release.
+
+----
+
 If you use the DuckDNS addon, you can only access Home Assistant through SSL. However, you might want to retrieve notification images directly from your HA's local IP. You can solve this by using the **NGINX Home Assistant SSL proxy** addon in addition to DuckDNS.
 
 Configuration steps:
