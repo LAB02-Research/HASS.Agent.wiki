@@ -1,3 +1,9 @@
+The wiki has moved to readthedocs: https://hassagent.readthedocs.io
+
+These pages won't get updated, and will be removed after the next release.
+
+----
+
 If you want to help out getting HASS.Agent translated into your prefered language, you can easily do so through our POEditor project - no coding knowledge required:
 
 [POEditor HASS.Agent Project](https://poeditor.com/join/project/R7HIVG0wie)
