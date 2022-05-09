@@ -1,3 +1,9 @@
+The wiki has moved to readthedocs: https://hassagent.readthedocs.io
+
+These pages won't get updated, and will be removed after the next release.
+
+----
+
 Windows' Performance Counters can enter a corrupt state from time to time. HASS.Agent will show this message:
 
 ![166555217-d549bc28-3cd5-487a-90ba-3305c63e1cbd](https://user-images.githubusercontent.com/81011038/166637029-8b1b6987-cc67-4020-9fc6-431add802c9d.png)
