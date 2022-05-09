@@ -1,3 +1,9 @@
+The wiki has moved to readthedocs: https://hassagent.readthedocs.io
+
+These pages won't get updated, and will be removed after the next release.
+
+----
+
 The info on this page is focussed on making sure notifications work on Home Assistant's side. Use [Notification Debugging - Client Side](https://github.com/LAB02-Research/HASS.Agent/wiki/Notification-Debugging-:-Client-Side) to debug on the client (HASS.Agent on your PC) side.
 
 If it still doesn't work after following all below steps, ask for help on [Discord](https://discord.gg/nMvqzwrVBU) or open a [Github Ticket](https://github.com/LAB02-Research/HASS.Agent/issues).
